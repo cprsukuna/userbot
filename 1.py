@@ -106,12 +106,12 @@ except ImportError:
 # ═══════════════════════════════════════════════════════
 #   CONFIG ← apna data yahan
 # ═══════════════════════════════════════════════════════
-API_ID = 
-API_HASH = ''
-PHONE = ''
+API_ID =31629262 
+API_HASH = 'd42c2ddf8d858a0472b5699fe26ebb14'
+PHONE = '+919872308407'
 
-OWNER_ID = 
-ARYA_BOT_OWNER = 
+OWNER_ID = 8921622144 
+ARYA_BOT_OWNER = 8921622144
 DEFAULTUSER = "𓆩\\ 𝐀ʀʏᴀ𓆪 🇦🇱"
 
 RAID_DELAY = 2
