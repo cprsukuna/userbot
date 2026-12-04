@@ -158,7 +158,7 @@ DEFAULT_PMPERMIT_PIC = "pic.jpg"
 FONT_DIR = "fonts"
 os.makedirs(FONT_DIR, exist_ok=True)
 
-DENY_MSG = "𓆩💢𓆪 𓆩 𝐀𝚁𝚈𝙰 𝙾𝙽 𝐓𝙾𝙿 🕸️⃟𓆪 𓆩💢𓆪"
+DENY_MSG = "𓆩💢𓆪 𓆩 𝐒ᴜᴋᴜɴᴀ 𝙾𝙽 𝐓𝙾𝙿 🕸️⃟𓆪 𓆩💢𓆪"
 
 AFK_QUOTES = [
     "🚶‍♂️ Taking a break, be back soon!",
