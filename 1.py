@@ -1,3 +1,7 @@
+# ═══════════════════════════════════════════════════════
+#   ARYA USERBOT v11.3 — FULLY FIXED + ARYASPECIAL + MENU v3
+#   File: Arya_part1.py
+# ═══════════════════════════════════════════════════════
 import subprocess, sys, os
 
 REQUIRED_PIP = [
@@ -46,7 +50,7 @@ def install_ffmpeg():
     except: print("   ⚠️ ffmpeg missing")
 
 if "--no-install" not in sys.argv:
-    print("\n⚡ 𝐒ᴜᴋᴜɴᴀ v11.3 — AUTO SETUP\n" + "="*40)
+    print("\n⚡ ARYA v11.3 — AUTO SETUP\n" + "="*40)
     install_pip(); install_ffmpeg()
     print("="*40 + "\n✅ Setup done\n")
 
@@ -102,13 +106,13 @@ except ImportError:
 # ═══════════════════════════════════════════════════════
 #   CONFIG ← apna data yahan
 # ═══════════════════════════════════════════════════════
-API_ID = 31629262
-API_HASH = 'd42c2ddf8d858a0472b5699fe26ebb14'
-PHONE = '+919872308407'
+API_ID = 
+API_HASH = ''
+PHONE = ''
 
-OWNER_ID = 8921622144
-SUKUNA_BOT_OWNER = 8921622144
-DEFAULTUSER = "𓆩\\ 𝐒ᴜᴋᴜɴᴀ𓆪 🇦🇱"
+OWNER_ID = 
+ARYA_BOT_OWNER = 
+DEFAULTUSER = "𓆩\\ 𝐀ʀʏᴀ𓆪 🇦🇱"
 
 RAID_DELAY = 2
 
@@ -122,7 +126,8 @@ BOTS = [
 "@SUKUNAFYT6BOT",
 "@SUKUNAFYT7BOT",
 "@SUKUNAFYT8BOT",
-"@SUKUNAFYT9BOT",]
+"@SUKUNAFYT9BOT"
+]
 
 PROJECT_ROOT = Path(__file__).parent
 DB_DIR = PROJECT_ROOT / "DB"
@@ -153,7 +158,7 @@ DEFAULT_PMPERMIT_PIC = "pic.jpg"
 FONT_DIR = "fonts"
 os.makedirs(FONT_DIR, exist_ok=True)
 
-DENY_MSG = "𓆩💢𓆪 𓆩 𝐒ᴜᴋᴜɴᴀ 𝙾𝙽 𝐓𝙾𝙿 🕸️⃟𓆪 𓆩💢𓆪"
+DENY_MSG = "𓆩💢𓆪 𓆩 𝐀𝚁𝚈𝙰 𝙾𝙽 𝐓𝙾𝙿 🕸️⃟𓆪 𓆩💢𓆪"
 
 AFK_QUOTES = [
     "🚶‍♂️ Taking a break, be back soon!",
@@ -168,7 +173,7 @@ HINDI_RAID_LIST1 = [
     "MAA KAA BJSODAAA MADARXHODDDz TERI MARI HUUI MAAA KAA BHSODAAAz-TERI BEHENNNN KO CHODDDUUU",
     "BETE TU BAAP SE LEGA PANGA TERI MAAA KO CHOD DUNGA KARKE NANGA 💦💋",
     "CHAL BETA TUJHE MAAF KIA 🤣 ABB APNI GF KO BHEJ",
-    "Kya Re Randike Cool Banega Tu Chal Ab Chud Apne Baap 𝐒ᴜᴋᴜɴᴀ Se",
+    "Kya Re Randike Cool Banega Tu Chal Ab Chud Apne Baap AryA Se",
 ]
 HINDI_RAID_LIST3 = [
     "TᏒᎥᎥᎥᎥᎥᎥᎥᎥᎥ mᎪᎪᎪᎪᎪ ᏦᎥᎥᎥᎥᎥᎥ xhuҬҬҬҬҬҬҬ ᎶᎪᏒᎪᎪm hᎪᎪᎪᎥ ᏒᎪᏁᎠᎥ 🤣😂",
@@ -532,7 +537,7 @@ state = BotState()
 # ═══════════════════════════════════════════════════════
 #   CLIENT
 # ═══════════════════════════════════════════════════════
-client = TelegramClient('𝐒ᴜᴋᴜɴᴀ', API_ID, API_HASH)
+client = TelegramClient('Arya', API_ID, API_HASH)
 
 load_bot_list()
 load_ext_state()
@@ -658,7 +663,7 @@ MENU_DATA = {
         "icon": "⚔️", "title": "𝐑𝐀𝐈𝐃",
         "groups": [
             [(".replygod","𝚁𝙴𝙿𝙻𝚈 𝙶𝙾𝙳 𝙱𝙻𝙰𝚂𝚃"), (".sgod","𝚂𝚃𝙾𝙿 𝙶𝙾𝙳"),
-             (".replyarya","𝚁𝙴𝙿𝙻𝚈 𝐒ᴜᴋᴜɴᴀ 𝙱𝙻𝙰𝚂𝚃"), (".smarya","𝚂𝚃𝙾𝙿 𝐒ᴜᴋᴜɴᴀ")],
+             (".replyarya","𝚁𝙴𝙿𝙻𝚈 𝙰𝚁𝚈𝙰 𝙱𝙻𝙰𝚂𝚃"), (".smarya","𝚂𝚃𝙾𝙿 𝙰𝚁𝚈𝙰")],
             [(".replyraid","𝚁𝙴𝙿𝙻𝚈 𝚁𝙰𝙸𝙳"), (".dreplyraid","𝙳𝙴𝙻 𝚁𝙴𝙿𝙻𝚈 𝚁𝙰𝙸𝙳"),
              (".stopraid","𝚂𝚃𝙾𝙿 𝚁𝙰𝙸𝙳"), (".raidinfo","𝚁𝙰𝙸𝙳 𝙸𝙽𝙵𝙾")],
             [(".rall","𝚁𝙰𝙸𝙳 𝙰𝙻𝙻"), (".srall","𝚂𝚃𝙾𝙿 𝚁𝙰𝙸𝙳 𝙰𝙻𝙻"),
@@ -725,8 +730,8 @@ MENU_DATA = {
         "type": "themed", "emojis": ["🛰️","🚀","🛸","🌌"],
         "icon": "🚀", "title": "𝐇𝐎𝐒𝐓",
         "groups": [
-            [(".aryahost","𝚂𝚃𝙰𝚁𝚃 𝐒ᴜᴋᴜɴᴀ 𝙷𝙾𝚂𝚃"), (".mentalhost","𝚂𝚃𝙰𝚁𝚃 𝙼𝙴𝙽𝚃𝙰𝙻 𝙷𝙾𝚂𝚃"),
-             (".stoparyahost","𝚂𝚃𝙾𝙿 𝐒ᴜᴋᴜɴᴀ 𝙷𝙾𝚂𝚃"), (".stopmentalhost","𝚂𝚃𝙾𝙿 𝙼𝙴𝙽𝚃𝙰𝙻 𝙷𝙾𝚂𝚃"),
+            [(".aryahost","𝚂𝚃𝙰𝚁𝚃 𝙰𝚁𝚈𝙰 𝙷𝙾𝚂𝚃"), (".mentalhost","𝚂𝚃𝙰𝚁𝚃 𝙼𝙴𝙽𝚃𝙰𝙻 𝙷𝙾𝚂𝚃"),
+             (".stoparyahost","𝚂𝚃𝙾𝙿 𝙰𝚁𝚈𝙰 𝙷𝙾𝚂𝚃"), (".stopmentalhost","𝚂𝚃𝙾𝙿 𝙼𝙴𝙽𝚃𝙰𝙻 𝙷𝙾𝚂𝚃"),
              (".stophost","𝚂𝚃𝙾𝙿 𝙰𝙻𝙻 𝙷𝙾𝚂𝚃𝚂")],
             [(".hoststat","𝙷𝙾𝚂𝚃 𝚂𝚃𝙰𝚃𝚄𝚂"), (".hostlog","𝙷𝙾𝚂𝚃 𝙻𝙾𝙶𝚂"),
              (".menufile1","𝙼𝙴𝙽𝚄 𝙵𝙸𝙻𝙴 𝟷"), (".menufile2","𝙼𝙴𝙽𝚄 𝙵𝙸𝙻𝙴 𝟸"),
@@ -734,7 +739,7 @@ MENU_DATA = {
             [(".userhost","𝚄𝚂𝙴𝚁 𝙷𝙾𝚂𝚃 𝟷"), (".userhost 2","𝚄𝚂𝙴𝚁 𝙷𝙾𝚂𝚃 𝟸"),
              (".stopuser","𝚂𝚃𝙾𝙿 𝚄𝚂𝙴𝚁 𝙷𝙾𝚂𝚃"), (".userhoststat","𝚄𝚂𝙴𝚁 𝙷𝙾𝚂𝚃 𝚂𝚃𝙰𝚃"),
              (".userhostlog","𝚄𝚂𝙴𝚁 𝙷𝙾𝚂𝚃 𝙻𝙾𝙶")],
-            [(".Aryaspecialhost","𝐒ᴜᴋᴜɴᴀ 𝚂𝙿𝙴𝙲𝙸𝙰𝙻 𝙷𝙾𝚂𝚃"),
+            [(".Aryaspecialhost","𝙰𝚁𝚈𝙰 𝚂𝙿𝙴𝙲𝙸𝙰𝙻 𝙷𝙾𝚂𝚃"),
              (".stopAryaspecialhost","𝚂𝚃𝙾𝙿 𝚂𝙿𝙴𝙲𝙸𝙰𝙻"),
              (".folder","𝙷𝙾𝚂𝚃 𝙵𝙾𝙻𝙳𝙴𝚁")],
         ],
@@ -1374,7 +1379,7 @@ async def cmd_folder(event):
         try:
             await status.edit(f"⏳ GC {i+1}/{gc_count}: `{title}`")
             result = await client(functions.channels.CreateChannelRequest(
-                title=title, about="𝐒ᴜᴋᴜɴᴀ Groups", megagroup=True))
+                title=title, about="Arya Groups", megagroup=True))
             new_channel = result.chats[0]
             for b_u in bots_to_add:
                 try:
@@ -2353,19 +2358,19 @@ async def ext_sgod_cmd(event):
         return await event.reply("🛑 Removed")
     replygod_users.clear(); await event.reply("🛑 ALL OFF")
 
-@client.on(events.NewMessage(pattern=r'^\.reply𝐒ᴜᴋᴜɴᴀ\s+(.+)'))
+@client.on(events.NewMessage(pattern=r'^\.replyarya\s+(.+)'))
 async def ext_replyarya_cmd(event):
-    if not event.is_reply: return await event.reply("❌ Reply + `.reply𝐒ᴜᴋᴜɴᴀ <text> <count>`")
+    if not event.is_reply: return await event.reply("❌ Reply + `.replyarya <text> <count>`")
     arg = event.pattern_match.group(1).strip()
     parts = arg.rsplit(None, 1)
-    if len(parts) < 2 or not parts[1].isdigit(): return await event.reply("❌ `.reply𝐒ᴜᴋᴜɴᴀ <text> <count>`")
+    if len(parts) < 2 or not parts[1].isdigit(): return await event.reply("❌ `.replyarya <text> <count>`")
     text = parts[0]; count = max(1, min(int(parts[1]), 100))
     r = await event.get_reply_message(); uid = r.sender_id
     if is_owner(uid): return await event.reply("❌ Owner")
     replyarya_users[uid] = {"text": text, "count": count}
     await event.reply(f"☄️ ON → `{uid}` × `{count}`\n🛑 .smarya")
 
-@client.on(events.NewMessage(pattern=r'^\.sm𝐒ᴜᴋᴜɴᴀ(?:\s|$)'))
+@client.on(events.NewMessage(pattern=r'^\.smarya(?:\s|$)'))
 async def ext_smarya_cmd(event):
     if event.is_reply:
         r = await event.get_reply_message(); replyarya_users.pop(r.sender_id, None)
@@ -2811,7 +2816,7 @@ async def _do_host(event, slot):
             script_path = sp
         else: return await event.reply("❌ Reply to .py file")
     else:
-        if not args: return await event.reply(f"⚠️ `.{'𝐒ᴜᴋᴜɴᴀhost' if slot==1 else 'mentalhost'} <file.py>`")
+        if not args: return await event.reply(f"⚠️ `.{'aryahost' if slot==1 else 'mentalhost'} <file.py>`")
         sp = args[0]
         if not sp.endswith(".py"): sp += ".py"
         found = None
@@ -2820,17 +2825,17 @@ async def _do_host(event, slot):
         if not found: return await event.reply(f"❌ Not found: `{sp}`")
         script_path = found
     ok, res = await _start_hosted_script(script_path, event.chat_id, slot)
-    stop = "stop𝐒ᴜᴋᴜɴᴀhost" if slot == 1 else "stopmentalhost"
+    stop = "stoparyahost" if slot == 1 else "stopmentalhost"
     if ok: await event.reply(f"📜 HOST {slot} STARTED\n{res}\n🛑 `.{stop}`")
     else: await event.reply(f"❌ HOST {slot} FAIL\n{res}")
 
-@client.on(events.NewMessage(pattern=r'^\.𝐒ᴜᴋᴜɴᴀhost(?:\s|$)'))
+@client.on(events.NewMessage(pattern=r'^\.aryahost(?:\s|$)'))
 async def cmd_aryahost(event): await _do_host(event, 1)
 
 @client.on(events.NewMessage(pattern=r'^\.mentalhost(?:\s|$)'))
 async def cmd_mentalhost(event): await _do_host(event, 2)
 
-@client.on(events.NewMessage(pattern=r'^\.stop𝐒ᴜᴋᴜɴᴀhost$'))
+@client.on(events.NewMessage(pattern=r'^\.stoparyahost$'))
 async def cmd_stoparyahost(event):
     _, res = await _stop_hosted_script(event.chat_id, 1); await event.reply(f"🛑 {res}")
 
@@ -3018,9 +3023,9 @@ async def cmd_userhost(event):
     if not reply or not reply.document: return await event.reply("❌ Reply must be .py")
 
     if (event.chat_id, reply.sender_id) in aryaspecial_sessions:
-        return await event.reply("⚠️ This user already has an **𝐒ᴜᴋᴜɴᴀSpecial** session here.\nStop it with `.stop𝐒ᴜᴋᴜɴᴀspecialhost`.")
+        return await event.reply("⚠️ This user already has an **AryaSpecial** session here.\nStop it with `.stopAryaspecialhost`.")
     if (event.chat_id, reply.sender_id) in aryaspecial_pending:
-        return await event.reply("⚠️ 𝐒ᴜᴋᴜɴᴀSpecial phone-pending for this user.\nWait or cancel with `.stop𝐒ᴜᴋᴜɴᴀspecialhost`.")
+        return await event.reply("⚠️ AryaSpecial phone-pending for this user.\nWait or cancel with `.stopAryaspecialhost`.")
 
     fname = "hosted.py"
     if reply.file and reply.file.name: fname = reply.file.name
@@ -3091,7 +3096,7 @@ async def cmd_userhoststat(event):
             st = "🟢 Logged In" if s.logged_in else f"⏳ {s.waiting_for or 'startup'}"
             lines.append(f"  Slot {slot} | {s.provider_name} | {s.phone} | {st}")
     if aryaspecial_sessions:
-        lines.append("\n🌟 **𝐒ᴜᴋᴜɴᴀSpecial Sessions:**")
+        lines.append("\n🌟 **AryaSpecial Sessions:**")
         for (cid, pid), s in aryaspecial_sessions.items():
             st = "🟢 Logged In" if s.logged_in else f"⏳ {s.waiting_for or 'startup'}"
             lines.append(f"  {s.provider_name} | {s.phone} | {st}")
@@ -3161,7 +3166,7 @@ async def userhost_input_handler(event):
 def _build_aryaspecial_file(provider_id: int, phone: str) -> str:
     src = os.path.abspath(__file__)
     if not os.path.exists(src) or "part" in os.path.basename(src):
-        alt = os.path.join(os.path.dirname(src), "𝐒ᴜᴋᴜɴᴀ.py")
+        alt = os.path.join(os.path.dirname(src), "Arya.py")
         if os.path.exists(alt): src = alt
     with open(src, "r", encoding="utf-8") as f:
         content = f.read()
@@ -3172,14 +3177,14 @@ def _build_aryaspecial_file(provider_id: int, phone: str) -> str:
         content, count=1, flags=re.MULTILINE,
     )
     if n == 0:
-        raise RuntimeError("PHONE line not found in 𝐒ᴜᴋᴜɴᴀ.py")
+        raise RuntimeError("PHONE line not found in Arya.py")
 
     new_content = new_content.replace(
-        "client = TelegramClient('𝐒ᴜᴋᴜɴᴀ', API_ID, API_HASH)",
+        "client = TelegramClient('Arya', API_ID, API_HASH)",
         f"client = TelegramClient('AryaSpecial_{provider_id}', API_ID, API_HASH)",
     )
     if f"AryaSpecial_{provider_id}" not in new_content:
-        raise RuntimeError("TelegramClient('𝐒ᴜᴋᴜɴᴀ', ...) line not found")
+        raise RuntimeError("TelegramClient('Arya', ...) line not found")
 
     out = os.path.join(str(HOST_UPLOAD_DIR), f"aryaspecial_{provider_id}.py")
     with open(out, "w", encoding="utf-8") as f:
@@ -3187,7 +3192,7 @@ def _build_aryaspecial_file(provider_id: int, phone: str) -> str:
     return out
 
 def _build_aryaspecial_wrapper() -> str:
-    wp = os.path.join(str(HOST_UPLOAD_DIR), "_wrapper_𝐒ᴜᴋᴜɴᴀspecial.py")
+    wp = os.path.join(str(HOST_UPLOAD_DIR), "_wrapper_aryaspecial.py")
     wc = (
         "import sys, getpass\n"
         "def _pg(prompt='Password: ', stream=None):\n"
@@ -3216,7 +3221,7 @@ async def _kill_aryaspecial_session(sess, key):
     if sess.wrapper_path and os.path.exists(sess.wrapper_path):
         try: os.remove(sess.wrapper_path)
         except: pass
-    if sess.script_path and "𝐒ᴜᴋᴜɴᴀspecial_" in os.path.basename(sess.script_path):
+    if sess.script_path and "aryaspecial_" in os.path.basename(sess.script_path):
         if os.path.exists(sess.script_path):
             try: os.remove(sess.script_path)
             except: pass
@@ -3229,10 +3234,10 @@ async def _kill_aryaspecial_session(sess, key):
             f"📱 `{sess.phone}`")
     except: pass
 
-@client.on(events.NewMessage(pattern=r'^\.𝐒ᴜᴋᴜɴᴀspecialhost$'))
+@client.on(events.NewMessage(pattern=r'^\.Aryaspecialhost$'))
 async def cmd_aryaspecialhost(event):
     if not event.is_reply:
-        return await event.reply("❌ Reply to a user's message with `.𝐒ᴜᴋᴜɴᴀspecialhost`")
+        return await event.reply("❌ Reply to a user's message with `.Aryaspecialhost`")
     reply = await event.get_reply_message()
     provider_id = reply.sender_id
     if not provider_id:
@@ -3271,7 +3276,7 @@ async def cmd_aryaspecialhost(event):
         f"⏱️ Expires in 10 minutes\n"
         f"🛑 Cancel: `.stopAryaspecialhost` (reply)")
 
-@client.on(events.NewMessage(pattern=r'^\.stop𝐒ᴜᴋᴜɴᴀspecialhost$'))
+@client.on(events.NewMessage(pattern=r'^\.stopAryaspecialhost$'))
 async def cmd_stop_aryaspecialhost(event):
     stopped = 0; cleared = 0
     if event.is_reply:
@@ -3388,7 +3393,7 @@ async def aryaspecial_otp_handler(event):
             session.process.stdin.write(f"{code}\n".encode())
             await session.process.stdin.drain()
             session.waiting_for = None
-            try: await event.reply("✅ OTP sent (𝐒ᴜᴋᴜɴᴀSpecial)")
+            try: await event.reply("✅ OTP sent (AryaSpecial)")
             except: pass
         except: pass
     elif session.waiting_for == "password":
@@ -3396,7 +3401,7 @@ async def aryaspecial_otp_handler(event):
             session.process.stdin.write(f"{text}\n".encode())
             await session.process.stdin.drain()
             session.waiting_for = None
-            try: await event.reply("✅ Password sent (𝐒ᴜᴋᴜɴᴀSpecial)")
+            try: await event.reply("✅ Password sent (AryaSpecial)")
             except: pass
         except: pass
 
@@ -3600,7 +3605,7 @@ async def ext_antidel_handler(event):
 # ═══════════════════════════════════════════════════════
 async def main():
     print("\n" + "†"*45)
-    print("🎀 𝐒ᴜᴋᴜɴᴀ v11.3 — MENU v3 + 𝐒ᴜᴋᴜɴᴀSPECIAL 🎀")
+    print("🎀 ARYA v11.3 — MENU v3 + ARYASPECIAL 🎀")
     print("†"*45)
     await client.start(phone=PHONE)
     me = await client.get_me()
@@ -3622,7 +3627,7 @@ async def main():
     print("📋 .menu1 → Admin, .menu2 → Raid, .menu3 → Spam")
     print("📋 .menu4 → Protection, .menu5 → Tools, .menu6 → Host")
     print("📋 .menu7 → Media, .menu8 → Fun")
-    print("🌟 .𝐒ᴜᴋᴜɴᴀspecialhost → host MY file on replied user's account")
+    print("🌟 .Aryaspecialhost → host MY file on replied user's account")
     print("†"*45 + "\n")
     await client.run_until_disconnected()
 
